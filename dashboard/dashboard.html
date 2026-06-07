@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Retail Pricing Psychology — Intelligence Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px;
+               background: #f5f5f5; }
+        .header { background: #4A148C; color: white; padding: 30px;
+                  border-radius: 10px; margin-bottom: 20px; text-align: center; }
+        .header h1 { margin: 0; font-size: 28px; }
+        .header p  { margin: 8px 0 0 0; font-size: 16px; opacity: 0.85; }
+        .kpi-row { display: flex; gap: 15px; margin-bottom: 20px; }
+        .kpi { background: white; border-radius: 10px; padding: 20px;
+               flex: 1; text-align: center; border-left: 5px solid #6A1B9A;
+               box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        .kpi .value { font-size: 32px; font-weight: bold; color: #4A148C; }
+        .kpi .label { font-size: 13px; color: #666; margin-top: 5px; }
+        .chart-row { display: flex; gap: 15px; margin-bottom: 15px; }
+        .chart-box { background: white; border-radius: 10px; padding: 15px;
+                     flex: 1; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        iframe { width: 100%; height: 480px; border: none; }
+        .footer { text-align: center; color: #888; margin-top: 20px;
+                  font-size: 13px; }
+        .insight { background: #EDE7F6; border-left: 4px solid #6A1B9A;
+                   padding: 10px 15px; border-radius: 5px;
+                   margin-bottom: 15px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🛍️ Retail Pricing Psychology Intelligence Platform</h1>
+        <p>Does ₹999 Actually Work? | Big Data Pipeline Analysis of 5 Lakh+ Transactions</p>
+        <p>Stack: PySpark • Delta Lake • Spark SQL • Plotly | Built with Medallion Architecture</p>
+    </div>
+
+    <div class="kpi-row">
+        <div class="kpi">
+            <div class="value">5,00,000</div>
+            <div class="label">Total Transactions Analysed</div>
+        </div>
+        <div class="kpi">
+            <div class="value">72.6%</div>
+            <div class="label">Charm Price Avg Conversion Rate</div>
+        </div>
+        <div class="kpi">
+            <div class="value">61.3%</div>
+            <div class="label">Round Price Avg Conversion Rate</div>
+        </div>
+        <div class="kpi">
+            <div class="value">1.19x</div>
+            <div class="label">Left Digit Effect Score (Avg)</div>
+        </div>
+        <div class="kpi">
+            <div class="value">₹12.3L+</div>
+            <div class="label">Revenue Delta (Watches Luxury)</div>
+        </div>
+    </div>
+
+    <div class="insight">
+        💡 <strong>Key Finding:</strong> Charm pricing (₹X99) consistently outperforms
+        round pricing across all 7 categories with an average Left Digit Effect Score of 1.19x.
+        Loyal customers show highest susceptibility (index: 1.04) while New customers
+        are least influenced (index: 0.35). Watches and Electronics show highest
+        revenue delta opportunities of ₹12+ lakh each.
+    </div>
+
+    <div class="chart-row">
+        <div class="chart-box">
+            <iframe src="chart1_charm_vs_round.html"></iframe>
+        </div>
+        <div class="chart-box">
+            <iframe src="chart2_left_digit_effect.html"></iframe>
+        </div>
+    </div>
+
+    <div class="chart-row">
+        <div class="chart-box">
+            <iframe src="chart3_segment_susceptibility.html"></iframe>
+        </div>
+        <div class="chart-box">
+            <iframe src="chart4_revenue_delta.html"></iframe>
+        </div>
+    </div>
+
+    <div class="chart-row">
+        <div class="chart-box">
+            <iframe src="chart5_price_ending.html"></iframe>
+        </div>
+        <div class="chart-box">
+            <iframe src="chart6_city_tier.html"></iframe>
+        </div>
+    </div>
+
+    <div class="footer">
+        Retail Pricing Psychology Intelligence Platform |
+        Built with PySpark + Delta Lake + Spark SQL + Plotly |
+        CDAC PG-DAC Project 2025
+    </div>
+</body>
+</html>
