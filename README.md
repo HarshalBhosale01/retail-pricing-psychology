@@ -111,7 +111,7 @@ retail_pricing_project/
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Clone the repo
 ```bash
@@ -144,7 +144,7 @@ python notebooks/phase4_dashboard.py
 start dashboard\dashboard.html
 ```
 
-## 👤 Author
+##  Author
 
 **Harshal Bhosale**
 PGCP-BDA — Centre for Development of Advanced Computing (CDAC)
